@@ -20,8 +20,6 @@ class Solution {
             if (n % i == 0) {
                 answer += i;
                 
-                System.out.println(i);
-                
                 if (i != n / i) {
                     answer += (n / i);
                 }

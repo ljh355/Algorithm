@@ -11,14 +11,14 @@ public class Solution {
         // }
         
         // 2. n을 형변환하여 푸는 방식
-//         String num = String.valueOf(n);
+        String num = String.valueOf(n);
         
-//         for (int i = 0; i < num.length(); i++) {
-//             answer += num.charAt(i) - '0';
-//         }
+        for (int i = 0; i < num.length(); i++) {
+            answer += num.charAt(i) - '0';
+        }
         
         // 3. Stream 메서드체이닝 연습
-        answer = String.valueOf(n).chars().map(c -> c - '0').sum();
+        // answer = String.valueOf(n).chars().map(c -> c - '0').sum();
 
         return answer;
     }
